@@ -15,6 +15,7 @@
 
 % character encoding
 \usepackage[utf8]{inputenc}                       % if you are not using xelatex ou lualatex, replace by the encoding you are using
+\usepackage{lmodern}                               % scalable Latin Modern fonts (same look as the 2024 PDF)
 %\usepackage{CJKutf8}                              % if you need to use CJK to typeset your resume in Chinese, Japanese or Korean
 
 % adjust the page margins
@@ -36,11 +37,13 @@
 % personal data
 \name{Jake}{Sauter}
 \title{Curriculum Vitae}                               % optional, remove / comment the line if not wanted
-\address{Longwood Medical Area, Boston Massachusetts}{}{}% optional, remove / comment the line if not wanted; the "postcode city" and and "country" arguments can be omitted or provided empty
+\address{Quincy, Massachusetts}{}{}% optional, remove / comment the line if not wanted; the "postcode city" and and "country" arguments can be omitted or provided empty
 \phone[mobile]{}                   % optional, remove / comment the line if not wanted
 %\phone[fax]{+3~(456)~789~012}                      % optional, remove / comment the line if not wanted
 \email{}                               % optional, remove / comment the line if not wanted
 \homepage{jakesauter.github.io}                     % optional, remove / comment the line if not wanted
+\social[linkedin]{jakesauter}
+\social[github]{jakesauter}
 %\extrainfo{additional information}                 % optional, remove / comment the line if not wanted
 %\photo[64pt][0.4pt]{picture}                       % optional, remove / comment the line if not wanted; '64pt' is the height the picture must be resized to, 0.4pt is the thickness of the frame around it (put it to 0pt for no frame) and 'picture' is the name of the picture file
 %\quote{Some quote}                                 % optional, remove / comment the line if not wanted
@@ -63,7 +66,7 @@
 
 \vspace{-1.8em}
 
-\small{Bioinformatics Data Scientist empowering researchers to explore their data and gain a deeper understanding of disease through all available biomedical data modalities (sequencing, imaging, single-cell, flow cytometry, etc.). I especially enjoy engineering efficient solutions to problems through software architecture, along with fundamental statistical applications that display data in an easy-to-grasp fashion to enable business decisions.  My industry and research experience enable me to share these insights through generative reports, software libraries, APIs and R-based web apps to attain real world impact.
+\small{Bioinformatics Data Scientist with 6+ years of industry experience helping researchers understand disease through every available biomedical data modality: bulk and single-cell sequencing, flow cytometry, cytokine panels and high-content imaging. I engineer efficient, well-architected software and pair it with sound statistics that make data easy to grasp and act on, delivered as automated reports, software libraries, APIs and R/Shiny web apps with real-world impact.
 }
 
 
@@ -74,19 +77,19 @@
 \begin{itemize}
 
 
-\item{\cventry{July 2022 -- current}{Bioinformatics Data Scientist }{Merck Research Labs}{Boston, MA}{}{\vspace{3pt} Developing end-to-end solutions across modalities using R, Python, Shiny and Connect to publish applications accessible across the organization. Configured high-performance AWS cloud-stack with Dockerization on Elastic Container Service (ECS) in a self-taught manner to develop and deploy and automatic bioinformatics analysis platform. Developing Database Systems from scratch with schema from user interviews, and Cloud-Based SQL ETLs with Databricks Serverless Compute for millions of rows of biological data.}{\vspace{3pt} }}
+\item{\cventry{July 2022 -- present}{Bioinformatics Data Scientist}{Merck Research Laboratories}{Boston, MA}{}{\vspace{3pt} Build end-to-end analysis solutions across modalities (RNA-seq, flow cytometry, MSD cytokine multiplex, and high-content imaging including brightfield and Cell Painting) in R and Python, published as Shiny applications on Posit Connect for scientists across the organization. Designed and deployed, self-taught, an automated bioinformatics analysis platform on a high-performance AWS stack (Docker on Elastic Container Service). Designed database systems from scratch with schemas drawn from user interviews, and cloud SQL ETLs on Databricks serverless compute for millions of rows of biological data.}}
 
 
-\item{\cventry{May 2021 -- July 2022}{Bioinformatics Data Science Intern}{Memorial Sloan Kettering Cancer Cener}{New York, NY}{}{\vspace{3pt} Developed a pipeline for the processing of large-scale flow-cytometry cohorts from sample-collection to treatment insights. Plans to containerize and automated pipeline with high-performance job-scheduling on MSK's internal cluster and integrate into clinical workflows with the MSK MIND Engineering Team.}{\vspace{3pt} }}
+\item{\cventry{May 2021 -- July 2022}{Bioinformatics Data Science Intern}{Memorial Sloan Kettering Cancer Center}{New York, NY}{}{\vspace{3pt} Developed a pipeline that processes large flow cytometry cohorts from sample collection to treatment insights, designed for containerized, automated runs with high-performance job scheduling on MSK's internal cluster and for integration into clinical workflows with the MSK MIND engineering team.}}
 
 
-\item{\cventry{March 2019 -- August 2020}{Data Scientist}{Northeast Information Discovery}{Canastota, NY}{}{\vspace{3pt} Played an influential role in a small research and development team formed with the sole purpose of designing, building and deploying mission-critical signal processing capabilities. Made use of Statistical and Machine Learning techniques as well as Linux scripting automation on a daily basis while working within modern agile processes. Responsible for training Deep Learning models and conducting report-driven analysis of developments and improvements.}}
+\item{\cventry{March 2019 -- August 2020}{Data Scientist}{Northeast Information Discovery}{Canastota, NY}{}{\vspace{3pt} Key member of a small research and development team that designed, built and deployed mission-critical signal processing capabilities. Applied statistical and machine learning methods and Linux scripting automation daily within an agile process. Trained deep learning models and wrote report-driven analyses of developments and improvements.}}
 
-\item{\cventry{June 2018 -- August 2018}{Undergraduate Researcher}{Center for the Neural Basis of Cognition}{Carnegie Mellon University/University of Pittsburgh}{}{\vspace{3pt} Wrangled data for statistical analysis of information density in various brain regions, presented in thoughtfully designed poster for presentation of experimental findings. Completed a 2 week Computational Neuroscience bootcamp filled with lectures from many leading researchers in the field. Completed a personal research project under advisement from professor Marc Coutanche (Univ. of Pitt.) in the Learning in Neural Systems Lab. }}
+\item{\cventry{June 2018 -- August 2018}{Undergraduate Researcher}{Center for the Neural Basis of Cognition}{Carnegie Mellon University/University of Pittsburgh}{}{\vspace{3pt} Led an fMRI research project in the Learning in Neural Systems Lab under Prof. Marc Coutanche (Univ. of Pittsburgh), analyzing information density across brain regions and presenting the findings as a poster. Completed a two-week computational neuroscience bootcamp with lectures from leading researchers.}}
 
 \vspace{6pt}
 
-\item{\cventry{June 2017--August 2017}{Undergraduate Researcher}{NSF MedIX REU}{Depaul University/University of Chicago}{}{\vspace{3pt} Acclimated into the field of Medical Informatics through a 10 week program as a member of a small research team under advisement of Dr. Jacob Furst and Dr. Daniela Stan Raicu. Developed skills associated with project planing, scientific reading, tracking research, and scientific writing. After a successful submission to the SPIE Houston 2018 conference, the paper was accepted for poster presentation, with the manuscript to be published in the conference proceedings later in 2018. Work was done in Python and is available for viewing on Github.}}
+\item{\cventry{June 2017--August 2017}{Undergraduate Researcher}{NSF MedIX REU}{DePaul University/University of Chicago}{}{\vspace{3pt} Ten-week medical informatics program on a small research team advised by Dr. Jacob Furst and Dr. Daniela Stan Raicu. The work, done in Python and available on GitHub, was accepted as a poster at SPIE Medical Imaging 2018 (Houston) and published in the conference proceedings.}}
 
 
 %\vspace{6pt}
@@ -105,12 +108,12 @@
 
 \begin{itemize}
 
-\item{\cventry{8/20-2/22}{GPA: 4.0}{Weill Cornell Graduate School of Medical Sciences}{NYC}{\textit{Master's of Computational Biology}}{}}
+\item{\cventry{Aug 2020 -- Feb 2022}{GPA: 4.0}{Weill Cornell Graduate School of Medical Sciences}{New York, NY}{\textit{M.S., Computational Biology}}{}}
 
 \vspace{5pt}
 
 
-\item{\cventry{8/16--12/18}{GPA: 3.54}{SUNY Oswego}{Oswego}{\textit{Major: Applied Mathematics, Minor: Computer Science; Phi Kappa Phi Honors Society}}{}}
+\item{\cventry{Aug 2016 -- Dec 2018}{GPA: 3.54}{SUNY Oswego}{Oswego, NY}{\textit{B.S., Applied Mathematics; minor in Computer Science; Phi Kappa Phi Honor Society}}{}}
 
 
 \end{itemize}
@@ -122,7 +125,7 @@
 \vspace{6pt}
 
 \begin{itemize}
-\item{\textbf{An Evaluation of Consensus Techniques for Diagnostic Interpretation} {: Published in SPIE Houston 2018 Conference Proceedings on work done at Depaul University during an NSF REU that took place the summer of 2017.}} 
+\item{\textbf{An Evaluation of Consensus Techniques for Diagnostic Interpretation}{. SPIE Medical Imaging 2018 (Houston), conference proceedings. Work from the 2017 NSF MedIX REU at DePaul University.}} 
 \textit{}
 \end{itemize}
 
@@ -143,7 +146,7 @@
 
 \vspace{.5em}
 
-\small{Integrating expert-annotated flow cytometry data from a range of Acute Myeloid Leukemias, Myeloproliferative Neoplasms, and Myelodisplastic Syndromes into a various dimensionality reduction and clustering techniques for rare cell population identification and disease understanding. Apart of every step of the process from reverse-engineering and data-mining annotation programs, to proper data processing and normalization. Over the next months of my thesis, anticipations are to model the high-dimensional cell-marker distributional shifts between different Myeloid-based diseases. }}
+\small{Integrated expert-annotated flow cytometry data from acute myeloid leukemias, myeloproliferative neoplasms and myelodysplastic syndromes, and applied a range of dimensionality reduction and clustering techniques to identify rare cell populations and understand disease. Owned every step, from reverse-engineering and data-mining the annotation software to data processing and normalization, and modeled high-dimensional shifts in cell-marker distributions between myeloid diseases.}}
 
 
 \vspace{6pt}
@@ -152,7 +155,7 @@
 
 \vspace{.5em}
 
-\small{ Project revolving around clinical group classification of cancer type from genomic data acquired through Microarrays, with the data specifically coming from the popular Golub (1999) data set. Throughout the course of the Capstone exposure to many data analysis techniques was facilitated, from dimensionality reduction (PCA) and cluster analysis to a wide array of classification techniques including Logistic Regression and SVM. After exploring many statistical methods for selecting differentially expressed genes, SAM was used to select the most differentially expressed genes at a controlled false discovery rate of 5\%. The dimensionality of these selected genes was then reduced to be used as features for a classifier. This project had great success in classifying new samples and the entire documented project can be found on my Github in the \href{https://github.com/jakesauter/Molecular_Classification_Capstone}{\textbf{Molecular\_Classification\_Capstone repository.}}}}
+\small{Classified cancer type from microarray gene expression (Golub 1999 data set). Selected differentially expressed genes with SAM at a 5\% false discovery rate, reduced dimensionality with PCA, and compared classifiers including logistic regression and SVM, with strong accuracy on held-out samples. Documented on GitHub in the \href{https://github.com/jakesauter/Molecular_Classification_Capstone}{\textbf{Molecular\_Classification\_Capstone repository}}.}}
 
 \vspace{6pt}
 
@@ -160,7 +163,15 @@
 
 \vspace{.5em}
 
-\small{Project completed during an NIH-funded summer 2018 undergraduate research opportunity under the advisement of Dr. Marc Coutanche. The purpose of this project was to locate functionally correlating regions of interest (ROIs) (e.g. correlating a brain region in the left hemisphere that responds to faces to a similar region in the right hemisphere that responds similarly). Once these regions were located, representational analysis was performed through Multi-Voxel Pattern Analysis to test for the similarity of representations. Multi-Voxel representations (fMRI) of ROIs were used as features describing the stimuli that subjects are viewing. These features were then used to train a machine learning classifier on the reserved test set of fMRI voxel recodings, generating a testing accuracy score. The specific interest of this project was to determine if the combination of corresponding ROI data increased classification results over either single hemispheric ROI. Results suggested this was the case and indicates that the representations are both different and informative.}}
+\small{NIH-funded summer 2018 project advised by Dr. Marc Coutanche. Located functionally corresponding regions of interest (ROIs) across the two hemispheres, then used multi-voxel pattern analysis of fMRI as features for a machine learning classifier. Combining corresponding ROIs improved classification over either hemisphere alone, suggesting the representations are distinct and informative.}}
+
+\vspace{6pt}
+
+\item{\textbf{Polylang (personal project): multilingual language-learning app}\textit{}
+
+\vspace{.5em}
+
+\small{Self-hosted speech recognition and translation server (GPU ensemble of speech models with majority-vote merging, FastAPI, Apptainer containers) behind a single-file web app with 1,300 phrase cards in 15 languages, live at \href{https://jakesauter.github.io}{\textbf{jakesauter.github.io}}.}}
 
 \end{itemize}
 
@@ -228,24 +239,25 @@
 \vspace{-.3em}
 
 
-\section{Technical and Personal Skills}
+\section{Technical Skills}
 
 \vspace{2pt}
 
 \begin{itemize}
 
-\item \textbf{Programming Languages:} Highly adaptable, mainly interested in the use of R or Python.  More than 5 years of programming experience has lead to familiarity with: C, C++, Python, and Java. Have programmed for a summer in Matlab and have taken courses where I have used Assembly, Javascript, HTML, CSS, and PHP.
+\item \textbf{Languages:} R (Bioconductor, tidyverse, Shiny), Python (pandas, scikit-learn, PyTorch, TensorFlow/Keras), SQL, Bash; also C/C++, Java, JavaScript.
 
 \vspace{4pt}
 
-\item \textbf{Proficient Technologies:} Comfortable in use of \LaTeX. Very proficient in a collaborative git workflow, as well as use of SQLite in a Data Science environment. Spent several months developing dataset pipelines using \textbf{Tensorflow}, as well as training large deep learning models using \textbf{Keras} ported to \textbf{R}. 
-\vspace{4pt}
-
-\item \textbf{Linux:} Operated with Linux as primary operating system for close to 5 years. Excelled in a class introducing super users and programmers to the tools available through the Linux command line. Have made use of many command line tools that allow for faster and more automated solutions to interesting problems.
+\item \textbf{Platforms:} AWS (ECS, Docker), Databricks, Posit Connect, Git, Linux (primary OS for 10+ years), HPC job scheduling, Apptainer.
 
 \vspace{4pt}
 
-\item \textbf{Research and Independence:} Accumulated research experience in which I was quite independent, and self-directed the research to successful results.
+\item \textbf{Analysis:} Bulk and single-cell RNA-seq, flow cytometry, cytokine multiplex, image-based profiling (Cell Painting), statistical modeling, machine and deep learning.
+
+\vspace{4pt}
+
+\item \textbf{Reporting:} Quarto and R Markdown, \LaTeX, interactive dashboards and web apps.
 
 \end{itemize}
 

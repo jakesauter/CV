@@ -77,7 +77,21 @@
 \begin{itemize}
 
 
-\item{\cventry{July 2022 -- present}{Bioinformatics Data Scientist}{Merck Research Laboratories}{Boston, MA}{}{\vspace{3pt} Build end-to-end analysis solutions across modalities (RNA-seq, flow cytometry, MSD cytokine multiplex, and high-content imaging including brightfield and Cell Painting) in R and Python, published as Shiny applications on Posit Connect for scientists across the organization. Designed and deployed, self-taught, an automated bioinformatics analysis platform on a high-performance AWS stack (Docker on Elastic Container Service). Designed database systems from scratch with schemas drawn from user interviews, and cloud SQL ETLs on Databricks serverless compute for millions of rows of biological data.}}
+\item{\cventry{July 2022 -- present}{Bioinformatics Data Scientist}{Merck Research Laboratories}{Boston, MA}{}{\vspace{3pt}
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item Build and maintain bioinformatics platforms across 9 scientific areas for 10+ research teams (about 7,800 commits across 68 repositories in 2026).
+\item Published 31 interactive R Shiny apps and 98 reports, decks and guides on Posit Connect in one year, giving biologists who don't program direct access to their data.
+\item Analyzed 52 DRUG-seq plates across 19 studies: bulk RNA-seq differential expression, pathway enrichment and go/no-go readouts for each candidate.
+\item Run a high-dimensional flow cytometry pipeline in production (AWS Batch, Docker), adding spectral unmixing for 7 cytometer platforms and exports that open directly in FlowJo and OMIQ.
+\item Moved large-scale clustering to GPUs: a 9.3-million-cell study now clusters in about 22 minutes on one H100, where the CPU step needed 99 minutes for a 500,000-cell subsample.
+\item Added an HPC (PBS) compute path for jobs too large for AWS Batch, cutting a 250 GB transfer from about a day to about 40 minutes.
+\item Engineered an MSD immunoassay QC platform with about 96\% test coverage, and audited 986 stored plates against their raw files.
+\item Built a PySpark/Databricks ETL for a CODEX tissue atlas (1,258 donors, 32.3 million cells), with checks matching 100,339 source values.
+\item Built causal-inference pipelines on 700 GB HPC nodes that reproduce a published reference result exactly (71 of 71 links).
+\item Developed LLM-based assistants that answer from an assay data warehouse and show the query behind every cited value; rebuilt three Spotfire dashboards in Datagrok in nine days.
+\item Caught data errors that changed conclusions: a sample-label swap (fix confirmed on 384 of 384 wells) and, while supporting two manuscripts, a merge error that moved a key correlation from $r=-0.87$ to $-0.07$.
+\item Trained colleagues in AI-assisted analysis and co-led two internal AI-tools workshops. Earlier: designed an automated analysis platform on AWS ECS and databases from user-interview schemas.
+\end{itemize}}}
 
 
 \item{\cventry{May 2021 -- July 2022}{Bioinformatics Data Science Intern}{Memorial Sloan Kettering Cancer Center}{New York, NY}{}{\vspace{3pt} Developed a pipeline that processes large flow cytometry cohorts from sample collection to treatment insights, designed for containerized, automated runs with high-performance job scheduling on MSK's internal cluster and for integration into clinical workflows with the MSK MIND engineering team.}}
@@ -131,10 +145,6 @@
 
 \vspace{8pt}
 
-\vspace{3pt}
-
-\newpage
-
 \subsection{Notable Projects}
 
 \vspace{3pt}
@@ -157,13 +167,6 @@
 
 \small{Classified cancer type from microarray gene expression (Golub 1999 data set). Selected differentially expressed genes with SAM at a 5\% false discovery rate, reduced dimensionality with PCA, and compared classifiers including logistic regression and SVM, with strong accuracy on held-out samples. Documented on GitHub in the \href{https://github.com/jakesauter/Molecular_Classification_Capstone}{\textbf{Molecular\_Classification\_Capstone repository}}.}}
 
-\vspace{6pt}
-
-\item{\textbf{Lateralization of Brain Function}\textit{}
-
-\vspace{.5em}
-
-\small{NIH-funded summer 2018 project advised by Dr. Marc Coutanche. Located functionally corresponding regions of interest (ROIs) across the two hemispheres, then used multi-voxel pattern analysis of fMRI as features for a machine learning classifier. Combining corresponding ROIs improved classification over either hemisphere alone, suggesting the representations are distinct and informative.}}
 
 \vspace{6pt}
 
@@ -177,64 +180,14 @@
 
 \vspace{-.3em}
 
-\section{Courses and Certifications}
+\section{Certifications}
 
 \vspace{2pt}
 
-\subsection{Johns Hopkins Genomic Data Science Specialization} 
-
-\vspace{-1em}
-
-\begin{multicols}{2}
 \begin{itemize}
-    \item Introduction to Genomic Technologies
-    \item Genomic Data Science with Galaxy
-    \item Python for Genomic Data Science
-    \item Algorithms for DNA Sequencing
-    \item Command Line Tools for Genomic Data Science
-    \item Bioconductor for Genomic Data Science
+\item Johns Hopkins Genomic Data Science Specialization (6 courses: genomic technologies, Galaxy, Python, DNA sequencing algorithms, command line, Bioconductor)
+\item DeepLearning.AI TensorFlow in Practice Specialization (4 courses) \quad $\cdot$ \quad U.\ Michigan Applied Data Science with Python (3 courses) \quad $\cdot$ \quad UC Davis SQL for Data Science
 \end{itemize}
-\end{multicols}
-
-\subsection{Tensorflow In Practice Specialization} 
-
-\vspace{-1em}
-
-\begin{multicols}{2}
-\begin{itemize}
-    \item Introduction to TensorFlow for Deep Learning
-    \item Convolutional Neural Networks in TensorFlow
-    \item Natural Language Processing in TensorFlow
-    \item Sequences, Time Series and Prediction
-\end{itemize}
-\end{multicols}
-
-\subsection{UMichigan Applied Data Science with Python Specialization
-} 
-
-\vspace{-1em}
-
-\begin{multicols}{2}
-\begin{itemize}
-    \item Introduction to Data Science in Python
-    \item Applied Plotting, Charting and Data Representation
-    \item Applied Machine Learning in Python
-\end{itemize}
-\end{multicols}
-
-
-\subsection{UC Davis Learn SQL Basics for Data Science Specialization} 
-
-\vspace{-1em}
-
-\begin{multicols}{2}
-\begin{itemize}
-    \item Data Wrangling, Analysis and AB Testing with SQL
-\end{itemize}
-\end{multicols}
-
-
-
 
 \vspace{-.3em}
 
@@ -249,7 +202,7 @@
 
 \vspace{4pt}
 
-\item \textbf{Platforms:} AWS (ECS, Docker), Databricks, Posit Connect, Git, Linux (primary OS for 10+ years), HPC job scheduling, Apptainer.
+\item \textbf{Platforms:} AWS (Batch, ECS), Docker, Databricks and PySpark, Posit Connect, Datagrok, HPC (PBS), GPU computing (H100), LLM tooling, Git, Linux (primary OS for 10+ years), Apptainer.
 
 \vspace{4pt}
 

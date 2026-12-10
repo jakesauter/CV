@@ -79,18 +79,18 @@
 
 \item{\cventry{July 2022 -- present}{Bioinformatics Data Scientist}{Merck Research Laboratories}{Boston, MA}{}{\vspace{3pt}
 \begin{itemize}\setlength{\itemsep}{1pt}
-\item Build and maintain bioinformatics platforms across 9 scientific areas for 10+ research teams (about 7,800 commits across 68 repositories in 2026).
+\item Built and run the analysis platforms scientists use company-wide: an RNA-seq screening analyzer, a flow cytometry pipeline with launcher and results viewer, a Cell Painting database and viewer, a tissue-imaging atlas, and an immunoassay QC app shared with an external CRO (9 scientific areas, 10+ research teams; about 7,800 commits across 68 repositories in 2026).
 \item Published 31 interactive R Shiny apps and 98 reports, decks and guides on Posit Connect in one year, giving biologists who don't program direct access to their data.
-\item Analyzed 52 DRUG-seq plates across 19 studies: bulk RNA-seq differential expression, pathway enrichment and go/no-go readouts for each candidate.
-\item Run a high-dimensional flow cytometry pipeline in production (AWS Batch, Docker), adding spectral unmixing for 7 cytometer platforms and exports that open directly in FlowJo and OMIQ.
-\item Moved large-scale clustering to GPUs: a 9.3-million-cell study now clusters in about 22 minutes on one H100, where the CPU step needed 99 minutes for a 500,000-cell subsample.
-\item Added an HPC (PBS) compute path for jobs too large for AWS Batch, cutting a 250 GB transfer from about a day to about 40 minutes.
-\item Engineered an MSD immunoassay QC platform with about 96\% test coverage, and audited 986 stored plates against their raw files.
-\item Built a PySpark/Databricks ETL for a CODEX tissue atlas (1,258 donors, 32.3 million cells), with checks matching 100,339 source values.
-\item Built causal-inference pipelines on 700 GB HPC nodes that reproduce a published reference result exactly (71 of 71 links).
-\item Developed LLM-based assistants that answer from an assay data warehouse and show the query behind every cited value; rebuilt three Spotfire dashboards in Datagrok in nine days.
-\item Caught data errors that changed conclusions: a sample-label swap (fix confirmed on 384 of 384 wells) and, while supporting two manuscripts, a merge error that moved a key correlation from $r=-0.87$ to $-0.07$.
-\item Trained colleagues in AI-assisted analysis and co-led two internal AI-tools workshops. Earlier: designed an automated analysis platform on AWS ECS and databases from user-interview schemas.
+\item Delivered differential expression, pathway enrichment, clustering and dose-response analyses with decision-ready readouts, including 52 DRUG-seq plates across 19 studies with a go/no-go readout for each candidate.
+\item Kept a high-dimensional flow cytometry pipeline in production (AWS Batch, Docker), adding spectral unmixing for 7 cytometer platforms and exports that open directly in FlowJo and OMIQ.
+\item Applied machine and deep learning, including CNN and vision-transformer image classifiers, and moved clustering to GPUs: a 9.3-million-cell study now clusters in about 22 minutes on one H100, where the CPU step needed 99 minutes for a 500,000-cell subsample.
+\item Built large-scale workflows in R, Python and PySpark on AWS Batch, HPC (PBS) and Databricks: a new HPC path cut a 250 GB transfer from about a day to 40 minutes, and a tissue-atlas ETL (1,258 donors, 32.3 million cells) is checked against 100,339 source values.
+\item Scaled causal-discovery pipelines to 700 GB HPC nodes, reproducing a published reference result exactly (71 of 71 links).
+\item Built validated, well-tested tools, including an MSD immunoassay QC platform used by an external CRO (about 96\% test coverage; 986 stored plates audited against raw files).
+\item Built LLM-based assistants and AI analysis agents that answer from scientific data warehouses and show the evidence and query behind every answer; rebuilt three Spotfire dashboards in Datagrok in nine days.
+\item Caught and corrected errors in data, code and a manuscript before they misled decisions: a sample-label error that reversed a study's conclusion (fix confirmed on 384 of 384 wells), and a merge error that moved a key correlation from $r=-0.87$ to $-0.07$.
+\item Supported postdoctoral publications, presented posters and talks, co-presented AI-tools workshops, and co-organize an AI journal club.
+\item Trained colleagues and coached bench scientists to build their own analyses and apps, and founded the team's shared coding guidelines and report templates.
 \end{itemize}}}
 
 
@@ -206,7 +206,7 @@
 
 \vspace{4pt}
 
-\item \textbf{Analysis:} Bulk and single-cell RNA-seq, flow cytometry, cytokine multiplex, image-based profiling (Cell Painting), statistical modeling, machine and deep learning.
+\item \textbf{Analysis:} Bulk and single-cell RNA-seq, high-throughput RNA-seq screening (DRUG-seq), flow and spectral cytometry, Cell Painting and high-content imaging, multiplex tissue imaging (CODEX), immunoassays (MSD), dose-response, causal inference, machine and deep learning (CNNs, vision transformers).
 
 \vspace{4pt}
 
